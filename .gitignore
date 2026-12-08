@@ -1,0 +1,54 @@
+# ===========================================
+# EXAMORA - files Git should NEVER upload
+# ===========================================
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Python cache / build files ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Secrets: API keys, passwords, tokens ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.*
+credentials*.json
+
+# ---- Personal data (face photos, documents) ----
+# The registered student photo is biometric data: each person keeps
+# their own copy locally (see image/README.md).
+image/*
+!image/README.md
+
+# ---- Runtime logs generated when the app runs ----
+exam_violations.csv
+examora_events.csv
+*.log
+
+# ---- Temporary files ----
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ---- IDE / editor settings ----
+.vscode/
+.idea/
+
+# ---- Operating system files ----
+Thumbs.db
+desktop.ini
+.DS_Store
